@@ -5,8 +5,22 @@ edition = "2024"
 
 [dependencies]
 axum = "0.8.9"
+config = { version = "0.15.27", default-features = false, features = ["yaml"] }
 serde = { version = "1.0.229", features = ["derive"] }
 tokio = { version = "1.54.1", features = ["full"] }
 
 [dev-dependencies]
 reqwest = "0.13.5"
+
+[dependencies.sqlx]
+version = "0.9.1"
+default-features = false
+features = [
+    "runtime-tokio",
+    "tls-rustls",
+    "macros",
+    "postgres",
+    "uuid",
+    "chrono",
+    "migrate",
+]
