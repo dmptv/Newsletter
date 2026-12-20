@@ -35,7 +35,7 @@ if [[ -z "${SKIP_DOCKER:-}" ]]; then
       --health-interval=1s \
       --health-timeout=5s \
       --health-retries=5 \
-      --publish "${DB_PORT}":5432 \
+      --publish "127.0.0.1:${DB_PORT}":5432 \
       --detach \
       --name "${CONTAINER_NAME}" \
       postgres:18 -N 1000
