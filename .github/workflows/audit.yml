@@ -2,7 +2,7 @@ name: Security audit
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0 * * 1" # every Monday at 00:00 UTC
   push:
     paths:
       - "**/Cargo.toml"
